@@ -27,7 +27,7 @@ CREATE TABLE `camiones` (
   `estado` enum('disponible','ocupado') DEFAULT 'disponible',
   `tiempo_ocupacion` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -58,7 +58,7 @@ CREATE TABLE `solicitudes` (
   PRIMARY KEY (`id`),
   KEY `camion_id` (`camion_id`),
   CONSTRAINT `solicitudes_ibfk_1` FOREIGN KEY (`camion_id`) REFERENCES `camiones` (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
